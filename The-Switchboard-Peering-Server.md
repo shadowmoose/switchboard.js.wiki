@@ -1,5 +1,7 @@
 Switchboard does not require any self-hosted peering servers in order to matchmake and connect clients. However, if you wish to host your own, this project comes with a working implementation of a more efficient matchmaking server you can use.
 
+
+## Running the Server
 In order to launch this server, you have two options. 
 
 ### 1. Download the Standalone
