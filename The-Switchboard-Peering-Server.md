@@ -2,7 +2,7 @@ Switchboard does not require any self-hosted peering servers in order to matchma
 
 
 ## Running the Server
-In order to launch this server, you have two options. 
+In order to launch this server, you have a few options. 
 
 ### 1. Download the Standalone
 
@@ -11,6 +11,10 @@ This is the preferred option for most users. Each [release](https://github.com/s
 ### 2. Clone the project, and run it with Yarn
 
 if you wish to run it yourself, or perhaps to make changes, you can simply download the Switchboard source code, run `yarn install`, then launch the server via the `yarn run-server` command. 
+
+### 3. Launch it through Docker
+
+If you want to run via Docker, an image has been created. Check it out over at the [Docker Hub](https://hub.docker.com/r/shadowmoose/switchboard.js).
 
 ## Configuration
 For help with the available config options, run the server with the `--help` flag. Each option supports either a command-line flag, or a `SPS_*` environment variable - both of which can be used to customize how the standalone server operates.
