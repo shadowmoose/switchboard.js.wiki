@@ -14,3 +14,20 @@ if you wish to run it yourself, or perhaps to make changes, you can simply downl
 
 ## Configuration
 For help with the available config options, run the server with the `--help` flag. Each option supports either a command-line flag, or a `SPS_*` environment variable - both of which can be used to customize how the standalone server operates.
+
+### Most Common Arguments/Environment variables:
++ __--host__  (SPS_HOST) The host address to bind. Default "localhost".
+
++ __--port__  (SPS_PORT) The port to bind. Default "8080"
+
++ __--pass__  (SPS_PASS) The passcode to use for this server. Defaults to no password.
+
++ __--quiet__ (SPS_QUIET) Silence the logging when running standalone. Default "false".
+
++ __--stats__ (SPS_STAT_FREQ) How frequently, in seconds, to print server stats. Use 0 to disable. Default "60".
+
++ __--ping_text__ (SPS_PING_TEXT) If true, sends pings using actual WebSocket messages. Default "true".
+
++ __--ping__  (SPS_PING_FREQ) How frequently, in seconds, to ping connected clients. Default "60".
+
+__Example Launch Command:__ `./peering-server-win.exe --host "localhost" --port "8080" --pass "" --quiet "false" --stats "60" --ping_text "true" --ping "60"`
