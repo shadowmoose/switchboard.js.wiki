@@ -14,7 +14,7 @@ if you wish to run it yourself, or perhaps to make changes, you can simply downl
 
 ### 3. Launch it through Docker
 
-If you want to run via Docker, an image has been created. Check it out over at the [Docker Hub](https://hub.docker.com/r/shadowmoose/switchboard.js).
+If you want to run via Docker, an image has been created. Check it out over at the [Docker Hub](https://hub.docker.com/r/shadowmoose/switchboard.js). You can also build it yourself by running `yarn build` first, then running `docker build -t switchboard .`
 
 ## Configuration
 For help with the available config options, run the server with the `--help` flag. Each option supports either a command-line flag, or a `SPS_*` environment variable - both of which can be used to customize how the standalone server operates.
